@@ -229,6 +229,16 @@ const PORTFOLIO_DATA = {
       video: "",
       github: "https://github.com/Dawadulopu88/anadi-law-firm",
       demo: "https://anadi-law-firm.vercel.app/"
+    },
+         {
+      title: "TICKETÉ – Event Ticketing Platform",
+      ref: "OUT-07",
+      stack: ["Next.js","React","Vercel"],
+      description: "Built the frontend of an event ticketing platform for Bangladesh, covering event discovery, organizer event creation\nand ticket lookup. Implemented a checkout flow with guest or signed-in purchase and gift-ticket option; deployed on Vercel.",
+      image: "assets/projects/ticket-event-ticketing-platform.jpg",
+      video: "",
+      github: "https://github.com/Dawadulopu88/Tickete_Frontend",
+      demo: "https://tickete-ten.vercel.app/"
     }
   ],
 
