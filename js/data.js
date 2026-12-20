@@ -185,7 +185,7 @@ const PORTFOLIO_DATA = {
       ref: "OUT-02",
       stack: ["Python", "Django", "Bootstrap", "SQLite/MySQL"],
       description: "A Django-based web application supporting expecting mothers through pregnancy with personalized guidance. Includes health tracking, informational resources, and progress monitoring features.",
-      image: "", // [FILL ME]
+      image: "MatriNest — Pregnancy Care & Wellness Portal.jpeg", // [FILL ME]
       video: "",
       github: "https://github.com/Dawadulopu88/Matri_Nest", // [FILL ME]
       demo: ""
