@@ -185,7 +185,7 @@ const PORTFOLIO_DATA = {
       ref: "OUT-02",
       stack: ["Python", "Django", "Bootstrap", "SQLite/MySQL"],
       description: "A Django-based web application supporting expecting mothers through pregnancy with personalized guidance. Includes health tracking, informational resources, and progress monitoring features.",
-      image: "MatriNest — Pregnancy Care & Wellness Portal.jpeg", // [FILL ME]
+      image: "assets/projects/MatriNest — Pregnancy Care & Wellness Portal.jpeg", // [FILL ME]
       video: "",
       github: "https://github.com/Dawadulopu88/Matri_Nest", // [FILL ME]
       demo: ""
@@ -219,6 +219,16 @@ const PORTFOLIO_DATA = {
       video: "",
       github: "https://github.com/Dawadulopu88/Energy__Generation", // [FILL ME]
       demo: ""
+    },
+         {
+      title: "Anadi Law Firm – Full-Stack Legal Services Platform",
+      ref: "OUT-06",
+      stack: ["Django","Django REST Framework","React","Vite","MySQL/SQLite"],
+      description: "Built a full-stack platform with a bilingual (English/Bangla) public website, legal-aid and consultation requests, and a\nknowledge hub. Developed a role-based firm dashboard (admin, staff, lawyer) for clients, cases, hearings, tasks, documents, invoices\nand payments, plus a client portal for case updates and documents. Designed a REST API with role-based permissions and documented routes",
+      image: "assets/projects/anadi-law-firm-full-stack-legal-services-platform.jpg",
+      video: "",
+      github: "https://github.com/Dawadulopu88/anadi-law-firm",
+      demo: "https://anadi-law-firm.vercel.app/"
     }
   ],
 
