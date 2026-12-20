@@ -175,7 +175,7 @@ const PORTFOLIO_DATA = {
       ref: "OUT-01",
       stack: ["Python", "PyTorch", "DistilBERT", "SBERT", "Scikit-learn"],
       description: "An AI-powered resume screening tool using NLP that extracts skills and experience from resumes with automated feedback. Benchmarks candidates against job requirements and ranks applicants based on relevance scoring.",
-      image: "", // [FILL ME]
+      image: "assets/projects/Resume Screening & Candidate Matching System.jpeg", // [FILL ME]
       video: "", // [FILL ME] optional, e.g. assets/projects/resume-screening.mp4
       github: "https://github.com/Dawadulopu88/Resume_Ranking", // [FILL ME]
       demo: "" // [FILL ME] optional live demo link
@@ -195,7 +195,7 @@ const PORTFOLIO_DATA = {
       ref: "OUT-03",
       stack: ["PHP", "MySQL", "XAMPP", "phpMyAdmin"],
       description: "A database-driven web app for reporting, searching, and managing lost and found items, with a normalized relational database and ER diagram designed from scratch.",
-      image: "", // [FILL ME]
+      image: "assets/projects/Lost & Found Item Management System.jpeg", // [FILL ME]
       video: "",
       github: "https://github.com/Dawadulopu88/Lost-Found", // [FILL ME]
       demo: ""
@@ -205,7 +205,7 @@ const PORTFOLIO_DATA = {
       ref: "OUT-04",
       stack: ["Arduino", "IR Sensors", "Soil Moisture Sensor", "Embedded C"],
       description: "An autonomous robot that follows a predefined path using IR sensors and automatically waters plants based on real-time soil moisture readings.",
-      image: "", // [FILL ME]
+      image: "assets/projects/Autonomous Line-Following Plant Watering Robot.jpeg", // [FILL ME]
       video: "",
       github: "https://github.com/Dawadulopu88/Plant_Watering_Robot", // [FILL ME]
       demo: ""
@@ -215,7 +215,7 @@ const PORTFOLIO_DATA = {
       ref: "OUT-05",
       stack: ["Arduino", "Piezoelectric Sensors", "Embedded Systems"],
       description: "A microcontroller-based system that harvests electrical energy from human footsteps, storing and converting the generated power for low-energy device usage.",
-      image: "", // [FILL ME]
+      image: "assets/projects/Piezoelectric Footstep Power Generation System.jpeg", // [FILL ME]
       video: "",
       github: "https://github.com/Dawadulopu88/Energy__Generation", // [FILL ME]
       demo: ""
